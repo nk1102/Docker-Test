@@ -18,7 +18,7 @@ app.post("/submit", async (req, res) => {
   const { itemName, itemDescription } = req.body;
 
   try {
-    await axios.post("http://backend:5000/submittodoitem", {
+    await axios.post("http://localhost:5000/submittodoitem", {
       itemName,
       itemDescription,
     });
